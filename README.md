@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Shreya 
 
-- 👀 I’m interested in AI and web development
+- 👀 I’m interested in AI
 - 🌱 I’m currently learning artificial intelligence and machine learning
 - 💞️ I’m looking to collaborate on exciting AI projects and innovative web applications
 - 📫 How to reach me: shreyaarun005@gmail.com
