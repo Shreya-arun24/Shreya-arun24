@@ -94,24 +94,14 @@
 
 ---
 
-## 📊 GitHub stats
+## 🧠 What I like building
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Shreya-arun24&theme=dark&hide_border=true&count_private=false" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shreya-arun24&theme=dark&hide_border=true&layout=compact" alt="Top languages"/>
+  <img src="assets/pipeline.svg" width="100%" alt="Animated pipeline: papers to parsing to LLM and SHAP to structured data"/>
 </p>
 
----
-
-## 🐍 Contribution snake
-
-<!-- Shows up after the "Generate Snake" GitHub Action runs once (see snake.yml) -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shreya-arun24/Shreya-arun24/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shreya-arun24/Shreya-arun24/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Shreya-arun24/Shreya-arun24/output/github-snake-dark.svg" />
-  </picture>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=false" alt="Random quote"/>
 </p>
 
 <p align="center"><i>📫 Reach me at <a href="mailto:shreyaarun005@gmail.com">shreyaarun005@gmail.com</a></i></p>
